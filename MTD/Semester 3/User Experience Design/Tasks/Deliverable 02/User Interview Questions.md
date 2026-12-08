@@ -74,7 +74,7 @@ clunky, but tells you most of the things you do need to know
 <hr>
 
 
-Interviewee #2 : Luna
+Interviewee #2 : Kirsi
 
 ## what are some of the space games you’ve played recently?
 
@@ -92,3 +92,7 @@ Interviewee #2 : Luna
 ### likes
 
 ### dislikes
+
+
+
+stop when reversing
