@@ -264,14 +264,58 @@ char* concatStrings2(char* string1, char* string2)
 ![[mina drool.png|311]]
 # 2- C++ Object Orientation
 
-# 3 - Game Loop and Physics
+The slides yap about basic stuff
+## Operator Overloading
 
-# 4 - Game Engine Components
+```c++
+type operator+(type left, type right);
+```
+## Inheritance
 
-# 5 - Game Evaluation Definition and Methods
+- public
+- private
+- protected
 
-# 6 - User Research
+We have CONSTRUCTERS, DESTRUCTERS,
+## Polymorphism
 
-# 7 - Design Process - Prototyping
+```c++
+void function(Dog &d);
+```
 
-# 8 - Evaluation
+![[Pasted image 20261215114304.png]]
+
+![[Pasted image 20261215114311.png]]
+
+![[Pasted image 20261215114319.png]]
+
+### Virtualness
+
+- pure virtual 
+	- pure virtual functions have no implementation
+	- classes become abstract
+	- no instantatiation
+	- derived classed must implement virtual functions
+- virtual
+	- realized dynamic binding at runtime
+	- polymorphsism→ proper function gets called
+	- overridable
+	- can all be implemented
+	
+![[Pasted image 20261215114553.png]]
+
+![[Pasted image 20261215114610.png]]
+## Inheritance
+
+C++ supports multiple inheritane
+
+Methods with overlapping names are not allowweed
+
+![[Pasted image 20261215114820.png]]
+# 3 - Game Engine Components
+
+# 4 - Game Evaluation Definition and Methods
+
+# 5 - Design Process - Prototyping
+
+# 6 - Evaluation
