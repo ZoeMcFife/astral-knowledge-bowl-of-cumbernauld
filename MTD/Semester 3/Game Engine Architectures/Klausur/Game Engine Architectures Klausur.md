@@ -312,7 +312,27 @@ C++ supports multiple inheritane
 Methods with overlapping names are not allowweed
 
 ![[Pasted image 20261215114820.png]]
+
+yadadadadada basics
 # 3 - Game Engine Components
+
+## Physics Loop
+
+![[Pasted image 20261216080541.png|282]]
+## Game World
+
+![[Pasted image 20261216081219.png|429]]
+
+singleton 
+
+## Events
+
+![[Pasted image 20261216081545.png]]
+
+![[Pasted image 20261216081823.png]]
+
+## Input
+
 
 # 4 - Game Evaluation Definition and Methods
 
